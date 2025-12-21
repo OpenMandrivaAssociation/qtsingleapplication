@@ -29,6 +29,11 @@ Patch1:     qtsingleapplication-remove-included-qtlockedfile.patch
 # Features for unbundling in Qupzilla, https://github.com/QupZilla/qupzilla/issues/1503
 Patch2:     qtsingleapplication-qupzilla.patch
 
+BuildRequires:	autoconf
+BuildRequires:	automake
+BuildRequires:	libtool-base
+BuildRequires:	slibtool
+BuildRequires:	make
 BuildRequires: qt5-qtbase-devel
 BuildRequires: qtlockedfile-qt5-devel
 
