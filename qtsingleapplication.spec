@@ -5,7 +5,7 @@
 Summary:    Qt library to start applications only once per user
 Name:       qtsingleapplication
 Version:    2.6.1
-Release:    35
+Release:    36
 
 License:    GPLv3 or LGPLv2 with exceptions
 URL:        https://doc.qt.digia.com/solutions/4/qtsingleapplication/qtsingleapplication.html
@@ -92,9 +92,9 @@ that use QtSingleCoreApplication.
 
 %prep
 %setup -qnqt-solutions-%{commit0}/%{name}
-%patch0 -p0
-%patch1 -p0
-%patch2 -p1
+%patch 0 -p0
+%patch 1 -p0
+%patch 2 -p1
 # use versioned soname
 sed -i "s,head,%(echo '%{version}' |sed -r 's,(.*)\..*,\1,'),g" common.pri
 
